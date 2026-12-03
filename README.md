@@ -4,15 +4,15 @@
 
 [![Website](https://img.shields.io/badge/website-perpscopier.com-22c55e)](https://perpscopier.com/)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-free-0078d4?logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/XP9C95JGG768QZ)
-![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4)
+![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4) ![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon%20%7C%20Intel-000000)
 ![Free during beta](https://img.shields.io/badge/price-free%20during%20beta-22c55e)
 [![X](https://img.shields.io/badge/-%40perpscopier-000000?logo=x&logoColor=white)](https://x.com/perpscopier)
 
 [![PerpsCopier copies trades between Vest, Tradovate and Rithmic accounts](banner.png)](https://perpscopier.com/)
 
-**[PerpsCopier](https://perpscopier.com/)** is a Windows trade copier for **Vest Markets perps** (including **Vest Capital** accounts), **Tradovate** futures and **Rithmic** futures (including TradeSea firms). You trade one leader account and every follower account copies it, each at its own size.
+**[PerpsCopier](https://perpscopier.com/)** is a Windows and Mac trade copier for **Vest Markets perps** (including **Vest Capital** accounts), **Tradovate** futures and **Rithmic** futures (including TradeSea firms). You trade one leader account and every follower account copies it, each at its own size.
 
-**Free during beta.** [Download for Windows](https://perpscopier.com/download/PerpsCopier-Setup.exe) · [Microsoft Store](https://apps.microsoft.com/detail/XP9C95JGG768QZ) · [Setup guide](https://perpscopier.com/guide.html)
+**Free during beta.** [Download for Windows](https://perpscopier.com/download/PerpsCopier-Setup.exe) · [Download for Mac (Apple Silicon)](https://perpscopier.com/download/PerpsCopier-mac-arm64.dmg) · [Mac (Intel)](https://perpscopier.com/download/PerpsCopier-mac-x64.dmg) · [Microsoft Store](https://apps.microsoft.com/detail/XP9C95JGG768QZ) · [Setup guide](https://perpscopier.com/guide.html)
 
 > This repository hosts documentation and the public issue tracker. The app itself is closed source.
 
@@ -55,7 +55,7 @@ The **Cockpit**: every copy group, each account's positions, stops, open P&L and
 
 ## Get started
 
-1. Install PerpsCopier from the [Microsoft Store](https://apps.microsoft.com/detail/XP9C95JGG768QZ) or the [website](https://perpscopier.com/) (Windows 10 and 11; Mac coming soon).
+1. Install PerpsCopier from the [Microsoft Store](https://apps.microsoft.com/detail/XP9C95JGG768QZ) or the [website](https://perpscopier.com/) (Windows 10 and 11; Mac with Apple Silicon or Intel).
 2. Create your PerpsCopier account in the app.
 3. Connect Vest, Tradovate or Rithmic on the Connections page.
 4. Make a copy group, pick a leader and followers, and set each follower's size.
